@@ -1,6 +1,6 @@
-# Marcus GL — Senior Full Stack Developer
+# Marcus Glaser - Senior Full Stack Developer
 
-I'm a results-driven Senior Full Stack Developer focused on building secure, scalable, and user-friendly web & mobile applications. I bring extensive experience across the full development lifecycle — designing frontend and backend systems, deploying cloud-based solutions, and ensuring security is integrated from day one. I specialize in secure authentication, encrypted data storage, vulnerability assessments, and CI/CD pipelines with security checks to ensure robust, resilient applications.
+I'm a results-driven Senior Full Stack Developer focused on building secure, scalable, and user-friendly web & mobile applications. I bring extensive experience across the full development lifecycle - designing frontend and backend systems, deploying cloud-based solutions, and ensuring security is integrated from day one. I specialize in secure authentication, encrypted data storage, vulnerability assessments, and CI/CD pipelines with security checks to ensure robust, resilient applications.
 
 Key strengths include solving complex problems, mentoring teams, and delivering high-quality, maintainable solutions that meet both business and technical goals.
 
